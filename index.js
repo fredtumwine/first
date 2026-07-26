@@ -22,7 +22,7 @@ const doctorShema = new mongoose.Schema({
 
     },
     email:{
-        type:String
+        type:String,
     },
     address:{
         type:String
